@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utkarsh Saxena - Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">US<span>.</span></a>
+
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#training" class="nav-link">Training</a></li>
+                <li class="nav-item"><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <!-- Theme Toggle Button -->
+                <li class="nav-button">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode"
+                        title="Toggle Dark/Light Mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                </li>
+                <!-- Small Download Button in Navbar -->
+                <li class="nav-button">
+                    <a href="https://drive.google.com/file/d/1LmnL1aV3Iwqcz_fuSMBi_ha-Y59L3su8/view?usp=sharing"
+                        target="_blank" class="btn btn-primary">
+                        <i class="fa-solid fa-download"></i> Resume
+                    </a>
+                </li>
+            </ul>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="hero-container">
+                <div class="hero-content fade-in">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="name">Utkarsh Saxena</h1>
+                    <h2 class="title">I build <span class="typing-text"></span><span class="cursor">&nbsp;</span></h2>
+                    <p class="intro">
+                        A Data Science & Software Developer experienced in building intelligent applications, managing
+                        databases, and developing robust backend systems. Let's create something extraordinary
+                        together.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-secondary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/utkarshsxn12" target="_blank" aria-label="GitHub"><i
+                                class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com/in/utkarshsxn12" target="_blank" aria-label="LinkedIn"><i
+                                class="fa-brands fa-linkedin"></i></a>
+                        <a href="mailto:utkarshsxn12@gmail.com" aria-label="Email"><i
+                                class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image fade-in">
+                    <img src="photo.png" alt="profile" class="profile-photo">
+                </div>
+            </div>
+            <!-- Interactive background element -->
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="section-title fade-in">
+                <h2>About Me</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="about-grid">
+                <!-- Highlight Quote -->
+                <div class="about-quote-card fade-in">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p>I’m a Data Science enthusiast and Software Developer who loves building real-world, data-driven
+                        solutions.</p>
+                </div>
+
+                <div class="about-pillars">
+                    <div class="pillar-card fade-in">
+                        <div class="pillar-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>The Specialization</h3>
+                        <p>Currently pursuing B.Tech in Computer Science, I specialize in transforming raw data into
+                            meaningful insights and intuitive applications. From analytics dashboards to full-stack
+                            systems, I enjoy solving problems that create real impact.</p>
+                    </div>
+                    <div class="pillar-card fade-in">
+                        <div class="pillar-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3>The Tech Arsenal</h3>
+                        <p>I actively work with technologies like Python, SQL, Power BI, and modern web frameworks,
+                            while continuously strengthening my skills in Data Structures and Algorithms.</p>
+                    </div>
+                    <div class="pillar-card fade-in">
+                        <div class="pillar-icon"><i class="fa-solid fa-rocket"></i></div>
+                        <h3>The Passion</h3>
+                        <p>Beyond coding, I’m passionate about learning new technologies, exploring innovative ideas,
+                            and building projects to improve my skills.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-container">
+                <!-- Education sub-section inside About -->
+                <div class="education fade-in">
+                    <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Lovely Professional University</h4>
+                                <h5>Bachelor of Technology - Computer Science and Engineering</h5>
+                                <span class="timeline-date">Aug 2023 - Present | Phagwara, Punjab</span>
+                                <p>Current CGPA: 6.78</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Don And Donna Convent</h4>
+                                <h5>Intermediate (PCM)</h5>
+                                <span class="timeline-date">Apr 2022 - May 2023 | Shahjahanpur, UP</span>
+                                <p>Percentage: 84.4%</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Don And Donna Convent</h4>
+                                <h5>Matriculation</h5>
+                                <span class="timeline-date">Apr 2020 - May 2021 | Shahjahanpur, UP</span>
+                                <p>Percentage: 88.8%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlights fade-in">
+                    <h3><i class="fa-solid fa-trophy"></i> Achievements & Extras</h3>
+
+                    <div class="achievements-grid">
+                        <div class="achievement-card">
+                            <i class="fa-brands fa-github achievement-icon"></i>
+                            <h4>Active GitHub Contributor</h4>
+                            <p class="ach-content">350+ contributions across data science & web projects</p>
+                            <span class="ach-extra">Consistently building and improving real-world applications</span>
+                        </div>
+
+                        <div class="achievement-card">
+                            <i class="fa-solid fa-hand-holding-heart achievement-icon"></i>
+                            <h4>Community Volunteer - Lions Club</h4>
+                            <p class="ach-content">Conducted coding sessions & supported social initiatives</p>
+                            <span class="ach-extra">Promoted digital awareness among school students</span>
+                        </div>
+
+                        <div class="achievement-card">
+                            <i class="fa-solid fa-code achievement-icon"></i>
+                            <h4>DSA Problem Solver</h4>
+                            <p class="ach-content">Solved 200+ DSA problems on LeetCode & GFG</p>
+                            <span class="ach-extra">Strong foundation in data structures & algorithms</span>
+                        </div>
+
+                        <div class="achievement-card">
+                            <i class="fa-solid fa-medal achievement-icon"></i>
+                            <h4>BinaryBlitz Hackathon</h4>
+                            <p class="ach-content">Built a project in a fast-paced competitive environment</p>
+                            <span class="ach-extra">Focused on innovation and teamwork</span>
+                        </div>
+
+                        <div class="achievement-card">
+                            <i class="fa-solid fa-award achievement-icon"></i>
+                            <h4>50 Days Badge on LeetCode</h4>
+                            <p class="ach-content">Maintained a consistent 50-day problem-solving streak</p>
+                            <span class="ach-extra">Demonstrated strong consistency and dedication</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section glass-section">
+            <div class="section-title fade-in">
+                <h2>Technical Skills</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Data Science & Machine Learning -->
+                <div class="skill-category fade-in">
+                    <h3 class="category-title"><i class="fa-solid fa-brain"></i> Data Science & ML</h3>
+                    <div class="skill-tags">
+                        <span class="tag"><i class="fa-solid fa-table"></i> Pandas</span>
+                        <span class="tag"><i class="fa-solid fa-calculator"></i> NumPy</span>
+                        <span class="tag"><i class="fa-solid fa-network-wired"></i> Scikit-learn</span>
+                        <span class="tag"><i class="fa-solid fa-chart-line"></i> Regression</span>
+                        <span class="tag"><i class="fa-solid fa-layer-group"></i> Classification</span>
+                        <span class="tag"><i class="fa-solid fa-circle-nodes"></i> Clustering</span>
+                    </div>
+                </div>
+
+                <!-- Programming -->
+                <div class="skill-category fade-in">
+                    <h3 class="category-title"><i class="fa-solid fa-code"></i> Programming</h3>
+                    <div class="skill-tags">
+                        <span class="tag"><i class="fa-brands fa-python"></i> Python</span>
+                        <span class="tag"><i class="fa-solid fa-microchip"></i> C++</span>
+                        <span class="tag"><i class="fa-solid fa-c"></i> C</span>
+                        <span class="tag"><i class="fa-brands fa-java"></i> Java</span>
+                        <span class="tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+                        <span class="tag"><i class="fa-brands fa-html5"></i> HTML</span>
+                        <span class="tag"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+                        <span class="tag"><i class="fa-solid fa-database"></i> SQL</span>
+                    </div>
+                </div>
+
+                <!-- Frameworks & Tools -->
+                <div class="skill-category fade-in">
+                    <h3 class="category-title"><i class="fa-solid fa-wrench"></i> Frameworks & Tools</h3>
+                    <div class="skill-tags">
+                        <span class="tag"><i class="fa-brands fa-react"></i> React</span>
+                        <span class="tag"><i class="fa-solid fa-bolt"></i> Next.js</span>
+                        <span class="tag"><i class="fa-brands fa-git-alt"></i> Git</span>
+                        <span class="tag"><i class="fa-brands fa-github"></i> GitHub</span>
+                        <span class="tag"><i class="fa-solid fa-database"></i> MySQL</span>
+                        <span class="tag"><i class="fa-solid fa-server"></i> SQL Server</span>
+                    </div>
+                </div>
+
+                <!-- Data Analysis -->
+                <div class="skill-category fade-in">
+                    <h3 class="category-title"><i class="fa-solid fa-chart-pie"></i> Data Analysis</h3>
+                    <div class="skill-tags">
+                        <span class="tag"><i class="fa-solid fa-magnifying-glass-chart"></i> EDA</span>
+                        <span class="tag"><i class="fa-solid fa-chart-bar"></i> Matplotlib</span>
+                        <span class="tag"><i class="fa-solid fa-chart-area"></i> Seaborn</span>
+                        <span class="tag"><i class="fa-solid fa-chart-pie"></i> Power BI</span>
+                        <span class="tag"><i class="fa-solid fa-file-excel"></i> Excel</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skill-category fade-in full-width">
+                    <h3 class="category-title"><i class="fa-solid fa-users"></i> Soft Skills</h3>
+                    <div class="skill-tags flex-center">
+                        <span class="tag soft"><i class="fa-solid fa-chart-line"></i> Analytical Thinking</span>
+                        <span class="tag soft"><i class="fa-solid fa-lightbulb"></i> Problem-Solving</span>
+                        <span class="tag soft"><i class="fa-solid fa-people-group"></i> Team Collaboration</span>
+                        <span class="tag soft"><i class="fa-solid fa-clock"></i> Time Management</span>
+                        <span class="tag soft"><i class="fa-solid fa-arrows-spin"></i> Adaptability</span>
+                        <span class="tag soft"><i class="fa-solid fa-book-open"></i> Continuous Learning</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="section-title fade-in">
+                <h2>Featured Projects</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="projects-container">
+                <!-- Project 1 -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="expensetrackerai.png" alt="ExpenseTrackerAI">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">ExpenseTrackerAI</h3>
+                        <div class="project-stack">
+                            <span>Next.js</span>
+                            <span>Tailwind</span>
+                            <span>PostgreSQL</span>
+                            <span>Prisma</span>
+                        </div>
+                        <div class="project-date">Nov 2025 – Dec 2025</div>
+                        <ul class="project-description">
+                            <li>Evaluated user spending data to build an AI-powered expense tracker that generates
+                                automated financial insights and summaries.</li>
+                            <li>Improved expense visibility and categorisation, helping users understand spending
+                                patterns and make informed decisions.</li>
+                            <li>Deployed a clean and intuitive user interface focused on seamless navigation and
+                                enhanced user experience.</li>
+                        </ul>
+                        <div class="project-links">
+                            <!-- [ADD_GITHUB_LINK_HERE] -->
+                            <a href="https://github.com/utkarshsxn12/next-expense-tracker-ai" target="_blank"
+                                class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+                            <!-- [ADD_LIVE_LINK_HERE] -->
+                            <a href="https://next-expense-tracker-ai-black.vercel.app/" target="_blank"
+                                class="btn-sm"><i class="fa-solid fa-external-link-alt"></i> Live Link</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="dpa.avif" alt="Daily Productivity Analyzer">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Daily Productivity Analyzer</h3>
+                        <div class="project-stack">
+                            <span>Python</span>
+                            <span>JavaScript</span>
+                            <span>CSS</span>
+                            <span>SQL Server</span>
+                        </div>
+                        <div class="project-date">May 2025 – Jun 2025</div>
+                        <ul class="project-description">
+                            <li>Developed a productivity analytics system that evaluates daily activity logs, detects
+                                work patterns, and generates focus scores using Python-based logic.</li>
+                            <li>Designed and managed a structured SQL database to store user activities, performance
+                                metrics, and weekly productivity trends.</li>
+                            <li>Implemented automated insight generation and performance recommendations through
+                                rule-based analysis and trend detection algorithms.</li>
+                        </ul>
+                        <div class="project-links">
+                            <!-- [ADD_GITHUB_LINK_HERE] -->
+                            <a href="https://github.com/utkarshsxn12/Daily-Productivity-Analyzer" target="_blank"
+                                class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="sps.png" alt="Smart Parking System">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Smart Parking System</h3>
+                        <div class="project-stack">
+                            <span>JavaScript</span>
+                            <span>CSS</span>
+                            <span>PHP</span>
+                            <span>SQL Server</span>
+                        </div>
+                        <div class="project-date">Feb 2025 – Mar 2025</div>
+                        <ul class="project-description">
+                            <li>Engineered a parking solution with heap-based slot prioritization to enhance allocation
+                                efficiency.</li>
+                            <li>Configured PHP with SQL Server to handle bookings, slot availability, and vehicle
+                                records.</li>
+                            <li>Executed a dynamic booking process with real-time billing calculation and UPI payment
+                                simulation.</li>
+                        </ul>
+                        <div class="project-links">
+                            <!-- [ADD_GITHUB_LINK_HERE] -->
+                            <a href="https://github.com/utkarshsxn12/Smart-Parking-System" target="_blank"
+                                class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Sales Analysis Dashboard -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="salesdashboard.png" alt="Sales Analysis Dashboard">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Sales Analysis Dashboard</h3>
+                        <div class="project-stack">
+                            <span>Power BI</span>
+                            <span>Excel</span>
+                            <span>SQL</span>
+                        </div>
+                        <div class="project-date">2025</div>
+                        <ul class="project-description">
+                            <li>Developed a comprehensive sales dashboard to monitor key performance indicators such as
+                                revenue growth and regional performance.</li>
+                            <li>Created interactive visualizations and reports to help stakeholders identify trends and
+                                make data-driven business decisions.</li>
+                            <li>Integrated multiple data sources and optimized data models for fast and accurate
+                                reporting.</li>
+                        </ul>
+                        <div class="project-links">
+                            <!-- [ADD_GITHUB_LINK_HERE] -->
+                            <a href="https://github.com/utkarshsxn12/Sales-Dashboard-PowerBI-Project" target="_blank"
+                                class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Retail Sales Analysis -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="retailsales.png" alt="Retail Sales Analysis">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Retail Sales Analysis</h3>
+                        <div class="project-stack">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>SQL</span>
+                            <span>Matplotlib</span>
+                        </div>
+                        <div class="project-date">2026</div>
+                        <ul class="project-description">
+                            <li>Conducted an in-depth exploratory data analysis on a large-scale retail dataset to
+                                uncover sales trends and customer behavior.</li>
+                            <li>Built robust data pipelines using Python and Pandas to clean, aggregate, and process
+                                complex transactional data.</li>
+                            <li>Extracted actionable insights regarding seasonal sales patterns and top-performing
+                                product categories.</li>
+                        </ul>
+                        <div class="project-links">
+                            <!-- [ADD_GITHUB_LINK_HERE] -->
+                            <a href="https://github.com/utkarshsxn12/RetailSalesAnalysis-SQL" target="_blank"
+                                class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Guess the Number Challenge -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="guessthenumber.png" alt="Guess the Number Challenge">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Guess the Number Challenge</h3>
+                        <div class="project-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-date">2025</div>
+                        <ul class="project-description">
+                            <li>Designed and developed an interactive, browser-based game where users guess a randomly
+                                generated number.</li>
+                            <li>Implemented core game logic using vanilla JavaScript, providing real-time hints and
+                                dynamic score tracking.</li>
+                            <li>Ensured a smooth user experience by incorporating engaging UI elements and responsive
+                                design principles.</li>
+                        </ul>
+                        <div class="project-links">
+                            <!-- [ADD_GITHUB_LINK_HERE] -->
+                            <a href="https://github.com/utkarshsxn12/Guess-the-Number-Challenge" target="_blank"
+                                class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+                            <!-- [ADD_LIVE_LINK_HERE] -->
+                            <a href="https://guess-the-number-challenge.vercel.app/" target="_blank" class="btn-sm"><i
+                                    class="fa-solid fa-external-link-alt"></i> Live Link</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Training Section -->
+        <section id="training" class="training section">
+            <div class="section-title fade-in">
+                <h2>Training</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="training-container">
+                <!-- Cipher Schools Training -->
+                <div class="training-card fade-in">
+                    <div class="training-header">
+                        <div class="training-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <div class="training-title-box">
+                            <h4>Data Structures & Algorithms (DSA) and DevOps</h4>
+                            <h5>Cipher Schools</h5>
+                            <div class="project-date"><i class="fa-regular fa-calendar"></i> Feb 2026 – Present</div>
+                        </div>
+                    </div>
+                    <div class="training-body">
+                        <ul class="feature-list">
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <p>Driving efficient problem-solving using advanced Data Structures and Algorithms.</p>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <p>Implementing version control best practices leveraging Git and GitHub.</p>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <p>Configuring streamlined CI/CD pipelines and executing practical deployment
+                                    strategies.
+                                </p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="training-card fade-in">
+                    <div class="training-header">
+                        <div class="training-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <div class="training-title-box">
+                            <h4>Mastering Data Structures and Algorithms</h4>
+                            <h5>Lovely Professional University (Summer Training)</h5>
+                            <div class="project-date"><i class="fa-regular fa-calendar"></i> Jun 2025 – Jul 2025</div>
+                        </div>
+                    </div>
+                    <div class="training-body">
+                        <ul class="feature-list">
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <p>Executed multiple programming questions on various platforms, developing a deep
+                                    understanding of core data structures.</p>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <p>Built a terminal-based Hospital Priority Management System using Max-Heap based
+                                    triage
+                                    scoring, achieving high reliability.</p>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-circle-check"></i>
+                                <p>Prepared comprehensive architectural reports discussing optimization initiatives to
+                                    increase system frequency and reliability.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="certificates section glass-section">
+            <div class="section-title fade-in">
+                <h2>Certificates</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="cert-grid">
+                <!-- Cert 1 -->
+                <div class="cert-card fade-in">
+                    <iframe src="Master AI.pdf#view=FitH&toolbar=0&navpanes=0&scrollbar=0" class="cert-pdf"
+                        title="Master Generative AI Certificate"></iframe>
+                    <div class="cert-info">
+                        <h4>Master Generative AI and Generative AI Tools</h4>
+                        <p>Udemy | Aug 2025</p>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="cert-card fade-in">
+                    <iframe src="Cloud Computing Nptel.pdf#view=FitH&toolbar=0&navpanes=0&scrollbar=0" class="cert-pdf"
+                        title="Cloud Computing Certificate"></iframe>
+                    <div class="cert-info">
+                        <h4>Cloud Computing</h4>
+                        <p>NPTEL | July 2025</p>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="cert-card fade-in">
+                    <iframe src="BitsandBytes.pdf#view=FitH&toolbar=0&navpanes=0&scrollbar=0" class="cert-pdf"
+                        title="Computer Networking Certificate"></iframe>
+                    <div class="cert-info">
+                        <h4>The Bits and Bytes of Computer Networking</h4>
+                        <p>Google | Nov 2024</p>
+                    </div>
+                </div>
+
+                <!-- Cert 4 -->
+                <div class="cert-card fade-in">
+                    <iframe src="DSA.pdf#view=FitH&toolbar=0&navpanes=0&scrollbar=0" class="cert-pdf"
+                        title="Data Structures and Algorithms Certificate"></iframe>
+                    <div class="cert-info">
+                        <h4>Data Structures and Algorithms</h4>
+                        <p>Certificate of Completion</p>
+                    </div>
+                </div>
+
+                <!-- Cert 5 -->
+                <div class="cert-card fade-in">
+                    <iframe src="JAVA.pdf#view=FitH&toolbar=0&navpanes=0&scrollbar=0" class="cert-pdf"
+                        title="Java Programming Certificate"></iframe>
+                    <div class="cert-info">
+                        <h4>Java Programming</h4>
+                        <p>Certificate of Completion</p>
+                    </div>
+                </div>
+
+                <!-- Cert 6 -->
+                <div class="cert-card fade-in">
+                    <iframe src="OOPs.pdf#view=FitH&toolbar=0&navpanes=0&scrollbar=0" class="cert-pdf"
+                        title="Object-Oriented Programming Certificate"></iframe>
+                    <div class="cert-info">
+                        <h4>Object-Oriented Programming (OOPs)</h4>
+                        <p>Certificate of Completion</p>
+                    </div>
+                </div>
+
+                <!-- Cert 7 -->
+                <div class="cert-card fade-in">
+                    <iframe src="Oracle.pdf#view=FitH&toolbar=0&navpanes=0&scrollbar=0" class="cert-pdf"
+                        title="Oracle Database Certificate"></iframe>
+                    <div class="cert-info">
+                        <h4>Oracle Database & SQL</h4>
+                        <p>Certificate of Completion</p>
+                    </div>
+                </div>
+
+                <!-- Cert 8 -->
+                <div class="cert-card fade-in">
+                    <iframe src="PEERTOPEER.pdf#view=FitH&toolbar=0&navpanes=0&scrollbar=0" class="cert-pdf"
+                        title="Peer-to-Peer Networks Certificate"></iframe>
+                    <div class="cert-info">
+                        <h4>Peer-to-Peer Networks</h4>
+                        <p>Certificate of Completion</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="section-title fade-in">
+                <h2>Get In Touch</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="contact-container fade-in">
+                <div class="contact-info">
+                    <p class="contact-desc">
+                        I am currently open to new opportunities. Whether you have a question or just want to say hi,
+                        I'll try my best to get back to you!
+                    </p>
+
+                    <div class="contact-blocks">
+                        <a href="mailto:utkarshsxn12@gmail.com" class="contact-item">
+                            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="details">
+                                <span>Email</span>
+                                <strong>utkarshsxn12@gmail.com</strong>
+                            </div>
+                        </a>
+
+                        <a href="tel:+919235270063" class="contact-item">
+                            <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="details">
+                                <span>Phone</span>
+                                <strong>+91 9235270063</strong>
+                            </div>
+                        </a>
+
+                        <a href="https://linkedin.com/in/utkarshsxn12" target="_blank" class="contact-item">
+                            <div class="icon"><i class="fa-brands fa-linkedin"></i></div>
+                            <div class="details">
+                                <span>LinkedIn</span>
+                                <strong>linkedin.com/in/utkarshsxn12</strong>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/utkarshsxn12" target="_blank" class="contact-item">
+                            <div class="icon"><i class="fa-brands fa-github"></i></div>
+                            <div class="details">
+                                <span>GitHub</span>
+                                <strong>github.com/utkarshsxn12</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Simple Contact Form UI (visual only) -->
+                <form class="contact-form" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        Send Message <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <a href="#home" class="logo">Utkarsh<span>.</span></a>
+            <div class="footer-social">
+                <a href="https://github.com/utkarshsxn12" target="_blank" aria-label="GitHub"><i
+                        class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/utkarshsxn12" target="_blank" aria-label="LinkedIn"><i
+                        class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> Utkarsh - Build with Passion💕</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- Certificate Modal -->
+    <div id="cert-modal" class="cert-modal">
+        <span class="cert-modal-close">&times;</span>
+        <div class="cert-modal-content">
+            <iframe id="cert-modal-iframe" src="" frameborder="0"></iframe>
+        </div>
+    </div>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
